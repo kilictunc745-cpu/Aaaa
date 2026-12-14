@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": {
+    "item": "tncanimals:crab_claw"
+  },
+  "result": "tncanimals:cooked_crab_claw",
+  "experience": 0.35,
+  "cookingtime": 100
+}

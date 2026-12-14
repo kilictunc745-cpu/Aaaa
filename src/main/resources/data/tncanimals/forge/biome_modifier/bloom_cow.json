@@ -1,0 +1,14 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "minecraft:flower_forest",
+    "minecraft:meadow",
+    "minecraft:sunflower_plains"
+  ],
+  "spawners": {
+    "type": "tncanimals:bloom_cow",
+    "weight": 12,
+    "minCount": 2,
+    "maxCount": 4
+  }
+}
